@@ -916,6 +916,10 @@ ol.default li { padding-left: 0.25em; }
 
 #nav-logo { width: 50px; }
 
+.mb-md {
+  margin-bottom: 5rem
+}
+
 /* Large */
 @media screen and (max-width: 1280px) {
   /* Basic */

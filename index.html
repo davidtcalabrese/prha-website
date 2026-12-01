@@ -16,9 +16,233 @@
 
         gtag('config', 'G-GBCRCVM0XP');
     </script>
+
+
+    <style>
+        #meeting-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            z-index: 999;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        #meeting-modal:target {
+            display: flex;
+        }
+
+        #meeting-modal .modal-content {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 2rem;
+            width: 100%;
+            max-width: 30rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            text-align: left;
+            color: #1e293b;
+            box-sizing: border-box;
+        }
+
+        #meeting-modal .badge {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            margin-bottom: 0.5rem;
+        }
+
+        #meeting-modal h2 {
+            margin: 0 0 1.25rem 0;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #0f172a;
+            line-height: 1.2;
+        }
+
+        #meeting-modal .meeting-details {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 1rem 1.25rem;
+            margin-bottom: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        #meeting-modal .detail-row {
+            display: flex;
+            flex-direction: column;
+            gap: 0.15rem;
+        }
+
+        #meeting-modal .detail-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #64748b;
+        }
+
+        #meeting-modal .detail-value {
+            font-size: 0.95rem;
+            color: #1e293b;
+            line-height: 1.4;
+        }
+
+        #meeting-modal .map-link {
+            display: inline-block;
+            margin-top: 0.35rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #0284c7;
+            text-decoration: none;
+        }
+
+        #meeting-modal .map-link:hover {
+            text-decoration: underline;
+            color: #0369a1;
+        }
+
+        #meeting-modal .calendar-section {
+            margin-bottom: 1.75rem;
+        }
+
+        #meeting-modal .calendar-label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #475569;
+            margin-bottom: 0.5rem;
+        }
+
+        #meeting-modal .calendar-links {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        #meeting-modal .cal-pill {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #0284c7;
+            background: #f0f9ff;
+            border: 1px solid #bae6fd;
+            padding: 0.4rem 0.75rem;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        #meeting-modal .cal-pill:hover {
+            background: #e0f2fe;
+            border-color: #7dd3fc;
+        }
+
+        #meeting-modal .modal-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        #meeting-modal .btn-primary {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            text-align: center;
+            background: #0284c7;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            padding: 0.75rem 1.25rem;
+            border-radius: 8px;
+            transition: background-color 0.15s ease;
+        }
+
+        #meeting-modal .btn-primary:hover {
+            background: #0369a1;
+        }
+
+        #meeting-modal .btn-secondary {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            text-align: center;
+            color: #475569;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-decoration: none;
+            padding: 0.6rem 1.25rem;
+            border-radius: 8px;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        #meeting-modal .btn-secondary:hover {
+            background: #f1f5f9;
+            color: #0f172a;
+        }
+    </style>
+
 </head>
 
+
+
 <body class="homepage is-preload">
+
+<div id="meeting-modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <span class="badge">Community Notice</span>
+            <h2>Upcoming HOA Meeting</h2>
+        </div>
+
+        <div class="meeting-details">
+            <div class="detail-row">
+                <span class="detail-label">Date</span>
+                <span class="detail-value">December 8, 2026</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Time</span>
+                <span class="detail-value">7:30 PM CST</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">
+                    City of Madison Police Department<br />
+                    1710 McKenna Blvd, Madison, WI 53711<br />
+                    <a href="https://www.google.com/maps/search/?api=1&query=City+of+Madison+Police+Department+1710+McKenna+Blvd+Madison+WI+53711" target="_blank" rel="noopener noreferrer" class="map-link">View on Google Maps</a>
+                </span>
+            </div>
+        </div>
+
+        <div class="calendar-section">
+            <span class="calendar-label">Add to Calendar:</span>
+            <div class="calendar-links">
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=PRHA+Meeting&dates=20261209T013000Z/20261209T023000Z&details=More+information+at+news.html%23meeting-2026&location=City+of+Madison+Police+Department%2C+1710+McKenna+Blvd%2C+Madison%2C+WI+53711" target="_blank" rel="noopener noreferrer" class="cal-pill">Google Calendar</a>
+                <a href="data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ADTSTART:20261209T013000Z%0ADTEND:20261209T023000Z%0ASUMMARY:PRHA%20HOA%20Meeting%0ALOCATION:City%20of%20Madison%20Police%20Department%2C%201710%20McKenna%20Blvd%2C%20Madison%2C+WI+53711%0AEND:VEVENT%0AEND:VCALENDAR" download="hoa-meeting-2026.ics" class="cal-pill">Apple / Outlook (.ics)</a>
+            </div>
+        </div>
+
+        <div class="modal-actions">
+            <a href="#" class="btn-primary" onclick="closeModal()">Got it</a>
+            <a href="news.html#meeting-2026" class="btn-secondary">More Information</a>
+        </div>
+    </div>
+</div>
+
+
+
 <div id="page-wrapper">
 
     <!-- Header -->
@@ -104,6 +328,12 @@
 </div>
 
 <!-- Scripts -->
+ <script>
+    if(!window.location.hash) {
+        window.location.hash = '#meeting-modal';
+    }
+</script>
+
 <script src="assets/js/jquery.min.js"></script>
 <script src="assets/js/jquery.dropotron.min.js"></script>
 <script src="assets/js/browser.min.js"></script>
