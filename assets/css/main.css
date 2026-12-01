@@ -406,7 +406,7 @@ textarea:focus {
 .index-wrapper .inner {
   position: relative;
   width: min(860px, calc(100% - 2.5rem));
-  margin: -7rem auto 0;
+  margin: 2rem auto 0;
   padding: clamp(1.5rem, 4vw, 3rem);
   border: 1px solid var(--line);
   border-radius: calc(var(--radius) + 6px);
@@ -434,33 +434,6 @@ textarea:focus {
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
-
-.next-meeting {
-  display: block;
-  margin-top: 1.5rem;
-  padding: 1rem 1.25rem;
-  border-left: 4px solid var(--accent);
-  border-radius: 10px;
-  background: #f0f7ff;
-  color: var(--text);
-  text-decoration: none;
-  transition: background-color 0.2s ease;
-}
-
-.next-meeting:hover { background: #e3f0ff; color: var(--text); }
-
-.next-meeting span { display: block; }
-
-.next-meeting-label {
-  color: var(--accent-dark);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.next-meeting-date { color: var(--ink); font-size: 1.2rem; }
-.next-meeting-where { color: var(--muted); font-size: 0.9rem; }
 
 /* ==========================================================================
    Footer
