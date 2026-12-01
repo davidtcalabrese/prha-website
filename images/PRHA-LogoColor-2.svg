@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556 205" width="556" height="205">
+  <defs>
+    <mask id="prha-full-r-cutout-v2">
+      <rect width="556" height="205" fill="white" />
+      <path d="M 34 26
+               H 90
+               C 124 26, 141 44, 141 72
+               C 141 95, 127 110, 107 116
+               L 140 174
+               H 113
+               L 84 122
+               H 56
+               V 192
+               H 34
+               Z" fill="black" />
+      <path d="M 56 46
+               H 87
+               C 106 46, 116 55, 116 72
+               C 116 88, 106 98, 87 98
+               H 56
+               Z" fill="white" />
+    </mask>
+  </defs>
+
+  <g id="emblem">
+    <rect x="8" y="12" width="148" height="154" rx="10" fill="#1B4965" mask="url(#prha-full-r-cutout-v2)" />
+    <path d="M 42 33
+             H 88
+             C 116 33, 131 48, 131 72
+             C 131 96, 116 111, 88 111
+             H 49
+             V 172
+             L 45.5 193
+             L 42 172
+             Z
+             M 49 40
+             V 104
+             H 87
+             C 110 104, 123 92, 123 72
+             C 123 52, 110 40, 87 40
+             Z" fill="#C87D32" fill-rule="evenodd" />
+  </g>
+
+  <text x="182" y="114" font-family="&#39;Inter&#39;, &#39;DM Sans&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="78" font-weight="600" letter-spacing="-2.5" fill="#1B4965">park</text>
+
+  <text x="356" y="114" font-family="&#39;Inter&#39;, &#39;DM Sans&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="78" font-weight="300" letter-spacing="-2" fill="#C87D32">ridge</text>
+
+  <text x="185" y="152" font-family="&#39;Inter&#39;, &#39;DM Sans&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="16.5" font-weight="500" letter-spacing="2.2" fill="#4A6572">HOMEOWNERS ASSOCIATION, INC.</text>
+</svg>

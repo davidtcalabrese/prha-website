@@ -4,9 +4,9 @@
 <head>
     <title>Park Ridge Homeowners Association</title>
     <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <link rel="stylesheet" href="assets/css/main.css"/>
-    <link rel="icon" type="image/x-icon" href="images/prha-logo.png">
+    <link rel="icon" type="image/x-icon" href="images/prha-logo.svg">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-GBCRCVM0XP"></script>
     <script>
@@ -298,16 +298,21 @@
         <div class="index-wrapper style1">
             <div class="inner">
 
-                <div class="title-container">
-                    <h2 id="prha-title">Park Ridge Homewners Association</h2>
-                </div>
                 <div id="banner-logo-container">
-                    <img src="images/PRHA-LogoColor-2.jpg" alt="Park Ridge Homeowners Association">
+                    <img src="images/PRHA-LogoColor-2.svg" alt="Park Ridge Homeowners Association">
                 </div>
 
                 <div id="sub-banner">
                     <p>Serving Our Community Since 1980</p>
                 </div>
+
+                <a href="news.html#meeting-2026" class="next-meeting">
+                    <span class="next-meeting-label">Next Meeting</span>
+                    <strong class="next-meeting-date">Tuesday, December 8, 2026 &middot; 7:30 PM</strong>
+                    <span class="next-meeting-where">Madison Police Dept. West District, 1710 McKenna Blvd</span>
+                </a>
+
+
             </div>
         </div>
 
@@ -322,15 +327,27 @@
                     <li><a href="contact-us.html">Contact Us</a></li>
                 </ul>
             </nav>
+            <p id="footer-address">Park Ridge Homeowners Association &middot; PO Box 44577, Madison, WI 53744</p>
         </footer>
     </div>
 
 </div>
 
-<!-- Scripts -->
- <script>
-    if(!window.location.hash) {
-        window.location.hash = '#meeting-modal';
+<script>
+    // Change the key when you post a new notice so people see it once more.
+    var MODAL_KEY = 'meetingModalSeen-2026-12';
+
+    function closeModal() {
+        try { localStorage.setItem(MODAL_KEY, '1'); } catch (e) {}
+    }
+
+    try {
+        if (!localStorage.getItem(MODAL_KEY) && !window.location.hash) {
+            window.location.hash = '#meeting-modal';
+        }
+    } catch (e) {
+        // Storage blocked (private mode): fall back to showing it
+        if (!window.location.hash) window.location.hash = '#meeting-modal';
     }
 </script>
 

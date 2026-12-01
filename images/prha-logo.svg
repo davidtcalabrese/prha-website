@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 205" width="180" height="205">
+  <defs>
+    <mask id="prha-r-cutout-v2">
+      <rect width="180" height="205" fill="white" />
+      <path d="M 42 26
+               H 98
+               C 132 26, 149 44, 149 72
+               C 149 95, 135 110, 115 116
+               L 148 174
+               H 121
+               L 92 122
+               H 64
+               V 192
+               H 42
+               Z" fill="black" />
+      <path d="M 64 46
+               H 95
+               C 114 46, 124 55, 124 72
+               C 124 88, 114 98, 95 98
+               H 64
+               Z" fill="white" />
+    </mask>
+  </defs>
+
+  <rect x="16" y="12" width="148" height="154" rx="10" fill="#1B4965" mask="url(#prha-r-cutout-v2)" />
+
+  <path d="M 50 33
+           H 96
+           C 124 33, 139 48, 139 72
+           C 139 96, 124 111, 96 111
+           H 57
+           V 172
+           L 53.5 193
+           L 50 172
+           Z
+           M 57 40
+           V 104
+           H 95
+           C 118 104, 131 92, 131 72
+           C 131 52, 118 40, 95 40
+           Z" fill="#C87D32" fill-rule="evenodd" />
+</svg>
