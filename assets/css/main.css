@@ -573,7 +573,6 @@ textarea:focus {
 @media screen and (max-width: 736px) {
   .container { width: calc(100% - 2rem); }
   .wrapper { padding: 1.5rem 0 2rem; }
-  .index-wrapper .inner { margin-top: -10rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
